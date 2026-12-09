@@ -3,17 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="asset-v" content="20261209-01">
+  <meta name="theme-color" content="#0a1f14">
   <title>Reforma Tributária Setorial | 50+ Segmentos</title>
   <meta name="description" content="Análise completa de como o IBS, a CBS e o IS afetam cada setor. LC 214/2025 e LC 227/2026.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261209-01">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="css/style.css?v=20261209-01">
 </head>
 <body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
   <header class="header">
     <div class="header-inner">
-      <a href="index.html" class="logo"><span class="logo-mark">RT</span> Reforma Tributária Setorial</a>
+      <a href="index.html" class="logo"><img class="logo-mark" src="logo.svg?v=20261209-01" width="36" height="36" alt=""> Reforma Tributária Setorial</a>
       <nav class="nav">
         <a href="index.html" class="active">Início</a>
         <a href="#setores">Setores</a>
@@ -36,7 +40,7 @@
     </div>
   </section>
 
-  <main class="container">
+  <main class="container" id="conteudo" tabindex="-1">
     <section id="intro" class="section">
       <h2 class="section-title">Módulo Introdutório</h2>
       <div class="intro-content">
@@ -144,16 +148,17 @@
     <section id="setores" class="section">
       <h2 class="section-title">Setores Analisados</h2>
       <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Buscar setor..." onkeyup="filterSectors()">
+        <label class="visually-hidden" for="searchInput">Buscar setor por nome, resumo ou tag</label><input type="search" id="searchInput" name="busca" placeholder="Buscar setor..." autocomplete="off">
       </div>
       <div class="filters">
-        <button class="filter-btn active" onclick="filterCategory('all', this)">Todos</button>
-        <button class="filter-btn" onclick="filterCategory('comercio', this)">Comércio</button>
-        <button class="filter-btn" onclick="filterCategory('servicos', this)">Serviços</button>
-        <button class="filter-btn" onclick="filterCategory('industria', this)">Indústria</button>
-        <button class="filter-btn" onclick="filterCategory('saude', this)">Saúde</button>
-        <button class="filter-btn" onclick="filterCategory('agro', this)">Agro & Alimentos</button>
+        <button type="button" class="filter-btn active" data-cat="all" aria-pressed="true">Todos</button>
+        <button type="button" class="filter-btn" data-cat="comercio" aria-pressed="false">Comércio</button>
+        <button type="button" class="filter-btn" data-cat="servicos" aria-pressed="false">Serviços</button>
+        <button type="button" class="filter-btn" data-cat="industria" aria-pressed="false">Indústria</button>
+        <button type="button" class="filter-btn" data-cat="saude" aria-pressed="false">Saúde</button>
+        <button type="button" class="filter-btn" data-cat="agro" aria-pressed="false">Agro & Alimentos</button>
       </div>
+      <p id="sectorCount" class="sector-count" aria-live="polite"></p>
       <div class="sectors-grid" id="sectorsGrid"></div>
     </section>
   </main>
@@ -163,8 +168,7 @@
     <p style="margin-top:.4rem">Conteúdo educativo sobre LC 214/2025 e LC 227/2026. Não substitui consultoria profissional.</p>
     <p style="margin-top:1rem"><a href="https://github.com/silvioalbqrq/50-Segmentos" target="_blank" rel="noopener">GitHub</a> · <a href="#intro">Topo</a></p>
   </footer>
-  <script src="js/protect.js"></script>
-  <script src="js/setores.js"></script>
-  <script src="js/app.js"></script>
+    <script defer src="js/setores.js?v=20261209-01"></script>
+  <script defer src="js/app.js?v=20261209-01"></script>
 </body>
 </html>
